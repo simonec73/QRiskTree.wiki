@@ -1,3 +1,3 @@
-The information is provided AS-IS, with no specific guarantee of any sort, and is licensed under [MIT](https://github.com/simonec73/QRiskTree?tab=MIT-1-ov-file#readme) conditions.
+The information is provided AS-IS, with no guarantee of any sort, and is licensed under [MIT](https://github.com/simonec73/QRiskTree?tab=MIT-1-ov-file#readme) conditions.
 <br/>If you have any question, please submit it using the [Discussions](https://github.com/simonec73/QRiskTree/discussions).
 <br/>Please file an [Issue](https://github.com/simonec73/QRiskTree/issues) if you find anything requiring corrections, amendments or clarifications.
